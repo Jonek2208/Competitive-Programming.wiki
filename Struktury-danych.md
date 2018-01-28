@@ -14,4 +14,4 @@ Jest to dobry punkt początkowy do nauki bardziej zaawansowanych algorytmów. Wi
 * kolejka monotoniczna / k-max kolejka 
 * struktura do reprezentowania zbiorów rozłącznych - find-union
 * podział tablicy na kubełki
-* drzewa przedziałowe
+* [drzewa przedziałowe](https://github.com/Jonek2208/Competitive-Programming/wiki/Drzewa-przedzia%C5%82owe)
