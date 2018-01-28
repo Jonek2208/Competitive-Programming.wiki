@@ -5,7 +5,7 @@
 * kolejka priorytetowa (priority_queue<>)
 * binarne drzewo poszukiwań - BST (set<> / multiset<>)
 * mapa (map<> / multimap<>)
-* struktury z haszowaniem (unordered_map<> / unordered_multimap<> / unordered_set<> / unordered_multiset<>)
+* struktury z haszowaniem (unordered_ ...  <>)
 * kolejka dwustronna (deque<>)
 ### Do pisania samemu
 * kolejka monotoniczna / k-max kolejka 
